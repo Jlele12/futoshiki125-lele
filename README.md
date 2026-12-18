@@ -8,6 +8,8 @@ Futoshiki Blitz: Fastest Inequality Grid Solver — main.py reads the test batch
 the answers to `/output/<id>.out`, one language (Python 3.13), stdlib only,
 no network. Every run is deterministic so both graded runs match byte for byte.
 
+The run is deterministic: every run writes the same bytes, so both graded runs match.
+
 ## Run it
 
 ```sh
